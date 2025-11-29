@@ -1,0 +1,5 @@
+﻿  8.1.char.cpp
+D:\Алгоритмізація\8.1.char\8.1.char.cpp(15,21): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+D:\Алгоритмізація\8.1.char\8.1.char.cpp(40,26): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+D:\Алгоритмізація\8.1.char\8.1.char.cpp(49,26): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+  8.1.char.vcxproj -> D:\Алгоритмізація\8.1.char\x64\Debug\8.1.char.exe
